@@ -1,0 +1,170 @@
+{
+  "restaurant": "Fast Foodie",
+  "currency": "PKR",
+  "categories": [
+    "Burgers",
+    "Wraps",
+    "Sides",
+    "Drinks",
+    "Deals"
+  ],
+  "items": [
+    {
+      "id": "4dd60449-21a1-4447-82c4-d37073c76b7e",
+      "name": "Zinger Burger",
+      "category": "Burgers",
+      "price": 550,
+      "description": "Crispy spicy chicken fillet with lettuce and mayo",
+      "available": true
+    },
+    {
+      "id": "cca37f98-7558-4868-8bfd-0d567043a9bb",
+      "name": "Classic Beef Burger",
+      "category": "Burgers",
+      "price": 650,
+      "description": "Grilled beef patty with cheese, lettuce, tomato and house sauce",
+      "available": true
+    },
+    {
+      "id": "f2c911ad-28d0-424c-bf06-3a3761caf770",
+      "name": "Double Patty Burger",
+      "category": "Burgers",
+      "price": 850,
+      "description": "Two beef patties, double cheese and house sauce",
+      "available": true
+    },
+    {
+      "id": "550efd0f-76b5-4220-8789-e2b8eac90232",
+      "name": "Veggie Burger",
+      "category": "Burgers",
+      "price": 450,
+      "description": "Vegetable patty with lettuce, tomato and mint mayo",
+      "available": true
+    },
+    {
+      "id": "861a2795-b453-45e5-80be-fa758bc3acbe",
+      "name": "Chicken Tikka Wrap",
+      "category": "Wraps",
+      "price": 480,
+      "description": "Chicken tikka, onion and mint sauce in a paratha wrap",
+      "available": true
+    },
+    {
+      "id": "8ff65118-bf11-4f4b-a854-81cfa7d4a1ba",
+      "name": "Beef Seekh Wrap",
+      "category": "Wraps",
+      "price": 520,
+      "description": "Beef seekh kebab with salad and chutney in a paratha wrap",
+      "available": true
+    },
+    {
+      "id": "cb910c6b-ed37-4cad-b98b-6bc13cb4927f",
+      "name": "Fries",
+      "category": "Sides",
+      "price": 220,
+      "description": "Crispy salted fries",
+      "available": true,
+      "sizes": [
+        {
+          "name": "regular",
+          "price": 220
+        },
+        {
+          "name": "large",
+          "price": 320
+        }
+      ]
+    },
+    {
+      "id": "c38dbee8-e8f3-456c-89d7-c51c4479898d",
+      "name": "Chicken Nuggets",
+      "category": "Sides",
+      "price": 380,
+      "description": "Six crispy chicken nuggets with dip",
+      "available": true
+    },
+    {
+      "id": "4dffe7ec-9d86-424c-80ad-8df7a6047406",
+      "name": "Hot Wings",
+      "category": "Sides",
+      "price": 420,
+      "description": "Six spicy chicken wings",
+      "available": true
+    },
+    {
+      "id": "c44fe32b-dde4-4ad4-8973-f146eb03ec5d",
+      "name": "Cola",
+      "category": "Drinks",
+      "price": 120,
+      "description": "Chilled soft drink",
+      "available": true,
+      "sizes": [
+        {
+          "name": "regular",
+          "price": 120
+        },
+        {
+          "name": "large",
+          "price": 180
+        }
+      ]
+    },
+    {
+      "id": "d5194fe8-fc24-4e0c-af84-158aed13df47",
+      "name": "Mineral Water",
+      "category": "Drinks",
+      "price": 80,
+      "description": "500 ml bottled water",
+      "available": true
+    },
+    {
+      "id": "22a675fb-bdfb-48bd-a272-e02a08328e8e",
+      "name": "Chocolate Shake",
+      "category": "Drinks",
+      "price": 350,
+      "description": "Thick chocolate milkshake",
+      "available": true
+    },
+    {
+      "id": "29594c25-ad97-42b0-a925-eb0f6d47fe68",
+      "name": "Zinger Combo",
+      "category": "Deals",
+      "price": 790,
+      "description": "Zinger Burger, regular fries and a regular cola",
+      "available": true
+    },
+    {
+      "id": "058849a3-b3ba-4b3e-a7ae-ecd3973da36b",
+      "name": "Family Deal",
+      "category": "Deals",
+      "price": 2400,
+      "description": "Two Zinger Burgers, one Beef Burger, large fries, six nuggets and three colas",
+      "available": true
+    }
+  ],
+  "addons": [
+    {
+      "id": "addon-cheese",
+      "name": "Extra cheese",
+      "price": 80
+    },
+    {
+      "id": "addon-sauce",
+      "name": "Extra sauce",
+      "price": 40
+    },
+    {
+      "id": "addon-jalapeno",
+      "name": "Jalapenos",
+      "price": 50
+    }
+  ],
+  "allowed_removals": [
+    "onion",
+    "tomato",
+    "lettuce",
+    "mayo",
+    "sauce",
+    "cheese"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "venvPath": "livekit-agent/agent",
+  "venv": ".venv",
+  "executionEnvironments": [
+    {
+      "root": "livekit-agent/agent/src",
+      "extraPaths": ["livekit-agent/agent/src", "livekit-agent/agent/.venv/lib/python3.15/site-packages"]
+    },
+    {
+      "root": "livekit-backend",
+      "extraPaths": ["livekit-backend", "livekit-backend/.venv/lib/python3.15/site-packages"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[project]
+name = "fast-foodie-agent"
+version = "0.1.0"
+description = "LiveKit voice order-taking agent for Fast Foodie"
+requires-python = ">=3.11"
+dependencies = [
+    "livekit-agents",
+    "python-dotenv",
+    "httpx",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["exceptions", "models", "utility", "backend_helper"]
