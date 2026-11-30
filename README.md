@@ -2,6 +2,10 @@
 
 An end-to-end voice AI ordering application for a fast-food restaurant (**Fast Foodie**) powered by **LiveKit Agents**, **FastAPI**, and **React + TypeScript**. Customers can browse the menu in the browser, start a real-time voice call with an AI order taker, place new pickup/delivery orders, or modify and cancel existing pending orders.
 
+## Demo
+
+[![Watch Demo Video](https://img.shields.io/badge/%E2%96%B6%20Watch%20Demo%20Video-Streamable-0F90FA?style=for-the-badge)](https://streamable.com/1ff0e9)
+
 ## Features
 
 - **Real-Time Voice Ordering**: Natural, low-latency voice conversations using LiveKit WebRTC, Deepgram STT, OpenAI LLM, and Cartesia TTS.
