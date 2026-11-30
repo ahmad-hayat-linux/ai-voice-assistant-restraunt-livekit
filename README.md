@@ -152,3 +152,7 @@ Open `http://localhost:5173` in your browser, allow microphone access, and start
 - **Voice Agent**: Deploy to LiveKit Cloud using the included `livekit-agent/agent/Dockerfile` and your `livekit.toml` configuration (`cp livekit.toml.example livekit.toml`).
 - **Backend**: Deploy `livekit-backend` to any Python hosting platform (e.g., Render, Railway, Fly.io) with the environment variables from `.env.example`.
 - **Frontend**: Build `livekit-client` with `npm run build` and deploy the `dist/` output to Vercel, Netlify, or Cloudflare Pages with `VITE_API_URL` set to your deployed backend URL.
+
+## License
+
+Copyright (c) 2026 Ahmad Hayat. All rights reserved. See [LICENSE](./LICENSE) for details.
